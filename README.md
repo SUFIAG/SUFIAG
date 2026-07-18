@@ -1,21 +1,22 @@
 <h1 align="center">Hi 👋, I'm Sufyan Abdul Ghani</h1>
 
 <p align="center">
-Senior Software Engineer • Backend & Cloud Specialist
+Senior Software Engineer • Backend & Cloud Specialist • Fintech Systems Architect
 </p>
 
 <p align="center">
-I design and build scalable backend systems and distributed architectures with a strong focus on performance, reliability, and real-world impact.
+I architect high-throughput, distributed backend systems that power critical financial operations. <br/>
+My focus is on building resilient, fault-tolerant infrastructure that scales seamlessly and operates flawlessly under extreme load—turning complex business requirements into robust, maintainable code.
 </p>
 
 ---
 
 ### 🚀 What I Do
-- Architect and develop **scalable backend systems** using Java & Spring Boot  
-- Design **microservices and distributed systems** for high availability  
-- Build and optimize **production-grade REST APIs**  
-- Deploy and operate services on **cloud-native platforms (AWS)**  
-- Translate complex problems into **clean, maintainable solutions**
+- **Architect Distributed Systems:** Design event-driven microservices and scalable architectures using Java & Spring Boot.
+- **Engineer for Scale:** Build and optimize production-grade REST APIs handling 2M+ daily requests with 99.95% uptime.
+- **Ensure Resilience:** Implement fault-tolerant patterns (Circuit Breakers, DLQs, Idempotency) for high-availability systems.
+- **Optimize Cloud Infrastructure:** Deploy and operate services on AWS using Docker & Kubernetes, treating cloud spend as a first-class engineering metric.
+- **Solve Complex Domains:** Deep expertise in Payments, AML, Fraud Detection, and Reconciliation workflows.
 
 ---
 
@@ -41,53 +42,70 @@ I design and build scalable backend systems and distributed architectures with a
 <img src="https://img.shields.io/badge/Java-%23ED8B00?style=flat&logo=java&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring%20Boot-%236DB33F?style=flat&logo=spring&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kotlin-%230095D5?style=flat&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-%2343853D?style=flat&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/AWS-%23FF9900?style=flat&logo=amazon-aws&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-%230db7ed?style=flat&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kubernetes-%23326ce5?style=flat&logo=kubernetes&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-%23316192?style=flat&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-%2300f?style=flat&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-%23DC382D?style=flat&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kafka-%23231F20?style=flat&logo=apache-kafka&logoColor=white"/>
 </p>
 
 ---
 
-### ⭐ Featured Projects
+### ⭐ Featured Projects: Fintech Backend Suite
 
 <p>
-<b>🔹 Scalable Microservices Platform</b><br/>
-Designed and implemented a microservices-based backend using Spring Boot and Docker.<br/>
-✅ Improved system scalability and reduced API latency (~20–30%) through optimized service communication<br/>
-✅ Implemented API Gateway and inter-service communication strategies
+<b>🔹 <a href="https://github.com/SUFIAG/payOps360">PayOps360</a> — Payment Operations Platform</b><br/>
+A comprehensive payment ops management platform streamlining payment processing, monitoring, and analytics across multiple providers.<br/>
+✅ Provider abstraction (Strategy pattern) and unified REST API<br/>
+✅ Idempotency engine and async webhook ingestion with DLQ support
 </p>
 
 <p>
-<b>🔹 High-Performance REST API System</b><br/>
-Developed production-grade APIs with focus on performance and efficiency.<br/>
-✅ Reduced response times via caching and query optimization (~25% improvement)<br/>
-✅ Enhanced data handling and minimized database load
+<b>🔹 <a href="https://github.com/SUFIAG/reconai">ReconIQ</a> — Reconciliation Engine</b><br/>
+Automated, rule-based reconciliation system matching financial transactions across disparate bank feeds and internal ledgers.<br/>
+✅ CSV/JSON feed parser with validation<br/>
+✅ Rule-based 1:1, 1:N, and N:M matching engine
 </p>
 
 <p>
-<b>🔹 Cloud-Native Deployment Pipeline</b><br/>
-Built CI/CD pipelines with containerized deployments using Docker & Kubernetes.<br/>
-✅ Reduced deployment time and manual effort significantly<br/>
-✅ Improved release reliability with automated build and deployment workflows
+<b>🔹 <a href="https://github.com/SUFIAG/sentinelai">Sentinel</a> — Fraud Detection Pipeline</b><br/>
+AI-driven fraud detection system for real-time financial transaction monitoring.<br/>
+✅ Event-driven architecture for real-time scoring<br/>
+✅ Risk rule engine and anomaly detection
+</p>
+
+<p>
+<b>🔹 <a href="https://github.com/SUFIAG/investraliq">Invstral</a> — AML Transaction Monitoring</b><br/>
+Comprehensive financial transaction monitoring and anti-money laundering (AML) platform.<br/>
+✅ High-throughput transaction ingestion<br/>
+✅ Compliance reporting and alert generation
+</p>
+
+<p>
+<b>🔹 <a href="https://github.com/SUFIAG/tradeasset">Tradesphere</a> — Trade Asset Risk Management</b><br/>
+Trade asset risk management product for financial institutions.<br/>
+✅ Portfolio risk calculation and exposure tracking<br/>
+✅ Secure, auditable backend architecture
 </p>
 
 ---
 
 ### 📊 Impact Snapshot
-- 🚀 Improved backend performance and reduced latency across critical services  
-- ⚡ Built systems capable of handling **high concurrency and production workloads**  
-- 🔧 Applied **clean architecture** for long-term maintainability  
-- 📦 Streamlined deployments through **automation and containerization**
+- 🚀 Scaled Java/Spring Boot platform to **2M+ daily requests** with 99.95% uptime  
+- ⚡ Reduced API latency by **40%** by refactoring service layer + Redis caching  
+- 💸 Cut AWS monthly cloud spend by **~$18K** via rightsizing and spot instances  
+- 📦 Led migration of monolith → 14 microservices, reducing deploy time from 45m to 8m  
 
 ---
 
-### 📈 GitHub Stats
+### 📈 Engineering Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sufiag&show_icons=true&hide_border=true" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sufiag&layout=compact&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SUFIAG&theme=default" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SUFIAG&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SUFIAG&theme=default" />
 </p>
 
 ---
@@ -111,4 +129,3 @@ Built CI/CD pipelines with containerized deployments using Docker & Kubernetes.<
 > Build systems that scale.  
 > Write code that lasts.  
 > Deliver solutions that matter.
-``
