@@ -5,7 +5,7 @@ Senior Fintech Infrastructure Engineer • Building AI-Driven Financial Systems,
 </p>
 
 <p>
-For the past 7+ years, I have architected high-throughput, distributed payment and global payroll systems moving tens of millions of dollars monthly across 30+ countries. My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before cutoff windows. I turn messy, multi-currency compliance and banking bottlenecks into seamless, audit-ready operations that scale effortlessly.
+For the past 7+ years, I have architected high-throughput, distributed payment and global payroll systems moving tens of millions of dollars monthly across 30+ countries. My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before cutoff windows. I turn multi-currency compliance and banking bottlenecks into seamless, audit-ready operations that scale.
 </p>
 
 
