@@ -4,7 +4,7 @@
 Senior Fintech Infrastructure Engineer • Building AI-Driven Financial Systems, Global Payroll &amp; Fault-Tolerant Cloud Architecture • Java • Go • Kafka • AWS • Kubernetes
 </p>
 
-<p align="center">
+<p>
 For the past 7+ years, I have architected high-throughput, distributed payment and global payroll systems moving tens of millions of dollars monthly across 30+ countries. <br/>
 My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before strict cutoff windows.
 </p>
