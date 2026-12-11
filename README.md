@@ -1,13 +1,14 @@
 <h1 align="center">Hi 👋, I'm Sufyan Abdul Ghani</h1>
 
 <p align="center">
-Senior Software Engineer • Backend & Cloud Specialist • Fintech Systems Architect
+Senior Fintech Infrastructure Engineer • Building AI-Driven Financial Systems, Global Payroll &amp; Fault-Tolerant Cloud Architecture • Java • Go • Kafka • AWS • Kubernetes
 </p>
 
 <p align="center">
-I architect high-throughput, distributed backend systems that power critical financial operations. <br/>
-My focus is on building resilient, fault-tolerant infrastructure that scales seamlessly and operates flawlessly under extreme load—turning complex business requirements into robust, maintainable code.
+For the past 7+ years, I have architected high-throughput, distributed payment and global payroll systems moving tens of millions of dollars monthly across 30+ countries. <br/>
+My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before strict cutoff windows.
 </p>
+
 
 ---
 
