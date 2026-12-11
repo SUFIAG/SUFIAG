@@ -6,35 +6,38 @@ Senior Fintech Infrastructure Engineer • Building AI-Driven Financial Systems,
 
 <p>
 For the past 7+ years, I have architected high-throughput, distributed payment and global payroll systems moving tens of millions of dollars monthly across 30+ countries.
-My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before strict cutoff windows.
+My focus is engineering resilient, fault-tolerant financial infrastructure that holds strict double-entry ledger integrity when banking APIs time out, webhooks arrive out of order, and critical settlements must clear before strict cutoff windows. I turn messy, multi-currency compliance and banking bottlenecks into seamless, audit-ready operations that scale effortlessly.
 </p>
 
 
 ---
 
-### 🚀 What I Do
-- **Architect Distributed Systems:** Design event-driven microservices and scalable architectures using Java & Spring Boot.
-- **Engineer for Scale:** Build and optimize production-grade REST APIs handling 2M+ daily requests with 99.95% uptime.
-- **Ensure Resilience:** Implement fault-tolerant patterns (Circuit Breakers, DLQs, Idempotency) for high-availability systems.
-- **Optimize Cloud Infrastructure:** Deploy and operate services on AWS using Docker & Kubernetes, treating cloud spend as a first-class engineering metric.
-- **Solve Complex Domains:** Deep expertise in Payments, AML, Fraud Detection, and Reconciliation workflows.
+🚀 What I Do
+
+• Architect Distributed Systems: Design event-driven Java & Spring Boot microservices moving $10M+ monthly across 15+ services. <br/>
+• Engineer for Scale: Build low-latency REST APIs handling 2M+ daily requests at 99.95% uptime and <120ms p95.<br/>
+• Ensure Ledger Resilience: Enforce double-entry accuracy with Idempotency, Circuit Breakers & DLQs across 500K+ monthly transactions.<br/>
+• Optimize Cloud Infrastructure: Run 25+ containerized services on AWS, Docker & Kubernetes, cutting cloud spend by 20%+.<br/>
+• Solve Complex Domains: Ship Payments, Global Payroll, AML, Fraud Detection & Reconciliation workflows across 30+ countries.<br/>
 
 ---
 
-### 🧠 Core Expertise
-- Backend Engineering (Java, Spring Boot, Kotlin)
-- System Design & Microservices Architecture
-- Distributed Systems & API Design
-- Cloud & DevOps (AWS, Docker, Kubernetes)
-- Database Design & Performance Optimization
+🧠 Core Expertise
+
+• Backend Engineering: Java, Spring Boot, Kotlin & Go </br>
+• System Design & Architecture: Event-Driven Microservices, Distributed Systems & High-Throughput REST/gRPC APIs</br>
+• AI & Intelligent Automation: AI-Driven Reconciliation, Anomaly Detection & LLM/RAG Workflow Integration</br>
+• Cloud & DevOps: AWS, Docker, Kubernetes, Kafka & CI/CD Pipelines</br>
+• Data & Performance: Relational/NoSQL Database Design, Double-Entry Ledgers & Query Optimization</br>
 
 ---
 
-### 🏗 Architecture Mindset
-- Design for **scalability, resilience, and failure handling**
-- Emphasize **clean architecture & modular design**
-- Focus on **performance tuning, observability & monitoring**
-- Build systems that are **easy to evolve and operate**
+🏗 Architecture Mindset
+
+• Design for Failure First: Build distributed systems assuming networks drop, webhooks arrive out of order, and third-party APIs time out.<br/>
+• Enforce Clean, Modular Boundaries: Structure domain-driven codebases that isolate business rules from infrastructure so teams ship faster without regressions.<br/>
+• Treat Observability as Core Code: Instrument systems with deep metrics, distributed tracing, and latency tuning to catch bottlenecks before users feel them.<br/>
+• Build for Longevity & Calm Operations: Favor boring, battle-tested patterns that scale predictably and eliminate late-night production firefighting.<br/>
 
 ---
 
